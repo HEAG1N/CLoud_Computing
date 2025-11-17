@@ -1,1 +1,1 @@
-"Versiunea 2" 
+"Prima linie pentru conflict" 
