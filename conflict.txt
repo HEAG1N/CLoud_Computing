@@ -1,1 +1,6 @@
+<<<<<<< HEAD
 "Prima linie pentru conflict" 
+=======
+"Versiunea 2" 
+"Versiunea 2" 
+>>>>>>> feature/conflict
