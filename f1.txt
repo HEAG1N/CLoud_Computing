@@ -1,2 +1,1 @@
-"Fisier pentru fast forward" 
-"Fisier pentru fast forward " 
+"fisier 1"  
